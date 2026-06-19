@@ -1,0 +1,4 @@
+# IntelNV Bench dependencies (already present on this machine).
+# CPU benchmarks need numpy; GPU benchmarks need CuPy built for CUDA 12.x.
+numpy>=2.0
+cupy-cuda12x>=13.0
