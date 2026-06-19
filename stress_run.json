@@ -1,0 +1,23 @@
+{
+  "tool": "IntelNV Bench",
+  "timestamp": "2026-06-15T14:06:27.081176+00:00",
+  "system": {
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070",
+      "memory_total_mib": 12282,
+      "driver_version": "560.94",
+      "cuda_capability": "8.9"
+    }
+  },
+  "cpu": null,
+  "gpu": null,
+  "stress": {
+    "duration_s": 6.9,
+    "interrupted": false,
+    "cpu_sustained_gflops": null,
+    "cpu_threads": null,
+    "gpu_sustained_tflops": 19.23,
+    "gpu_peak_temp_c": 68,
+    "gpu_peak_power_w": 199.3
+  }
+}

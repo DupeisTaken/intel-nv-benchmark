@@ -1,0 +1,82 @@
+{
+  "tool": "IntelNV Bench",
+  "timestamp": "2026-06-15T08:47:12.540851+00:00",
+  "system": {
+    "cpu": {
+      "name": "13th Gen Intel(R) Core(TM) i5-13400F",
+      "vendor": "GenuineIntel",
+      "physical_cores": 10,
+      "logical_cores": 16,
+      "max_clock_mhz": 2500
+    },
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 4070",
+      "memory_total_mib": 12282,
+      "driver_version": "560.94",
+      "cuda_capability": "8.9"
+    }
+  },
+  "cpu": {
+    "score": 831,
+    "results": [
+      {
+        "metric": "single_core_mops",
+        "value": 81.6,
+        "unit": "Mops/s"
+      },
+      {
+        "metric": "multi_core_mops",
+        "value": 544.2,
+        "unit": "Mops/s",
+        "scaling": 6.6,
+        "threads": 16
+      },
+      {
+        "metric": "fp32_matmul",
+        "value": 427.1,
+        "unit": "GFLOPS",
+        "n": 3072
+      },
+      {
+        "metric": "fp64_matmul",
+        "value": 133.5,
+        "unit": "GFLOPS",
+        "n": 2048
+      },
+      {
+        "metric": "memory_bandwidth",
+        "value": 5.4,
+        "unit": "GB/s"
+      }
+    ]
+  },
+  "gpu": {
+    "score": 1131,
+    "results": [
+      {
+        "metric": "fp32_matmul",
+        "value": 20820.1,
+        "unit": "GFLOPS",
+        "n": 6144
+      },
+      {
+        "metric": "fp64_matmul",
+        "value": 428.5,
+        "unit": "GFLOPS",
+        "n": 3072
+      },
+      {
+        "metric": "device_bandwidth",
+        "value": 455.1,
+        "unit": "GB/s"
+      },
+      {
+        "metric": "pcie_bandwidth",
+        "value": 11.6,
+        "unit": "GB/s",
+        "host_to_device": 11.6,
+        "device_to_host": 13.0
+      }
+    ]
+  }
+}
